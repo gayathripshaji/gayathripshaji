@@ -27,4 +27,4 @@ I have a background in Mathematics and a growing passion for exploring how mathe
 Always curious, always learning, and excited to explore new ideas!
 
 - GitHub: https://github.com/gayathripshaji
-- LinkedIn: https://linkedin.com/in/gayathri-p-s
+- LinkedIn: https://linkedin.com/in/gayathri-p-s-a15012428/
