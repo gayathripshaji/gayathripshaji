@@ -1,14 +1,30 @@
+# Hi, I'm Gayathri! 👋
 
- Hi 👋, I'm Gayathri
+🎓 M.Tech CSE Student | Data Science & Artificial Intelligence  
+🔬 Interested in Research, Machine Learning, Deep Learning & Computer Vision.
 
-💻 Developer | 🚀 Open Source Enthusiast | 🌱 Always Learning
+I have a background in Mathematics and a growing passion for exploring how mathematical concepts and computational techniques can solve real-world problems.
 
-## 🛠️ Tech Stack
-- Python • JavaScript • React • Node.js • Git
+### 💡 Areas of Interest
+- Artificial Intelligence & Machine Learning
+- Deep Learning
+- Data Science & Statistical Analysis
+- Image Processing & Computer Vision
+- Mathematics
 
-## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight)
+### 🛠️ Currently Learning
+- Python, Rust & Data Structures
+- Machine Learning & Deep Learning
+- Data Analytics and Visualization
+- Research-oriented AI applications
 
-## 📫 Connect
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_USERNAME
+### 🎯 Goals
+- Build meaningful AI/ML projects.
+- Explore interdisciplinary research.
+- Pursue research and higher studies in AI and Data Science.
+
+### 📫 Let's Connect!
+Always curious, always learning, and excited to explore new ideas!
+
+- GitHub: https://github.com/gayathripshaji
+- LinkedIn: https://linkedin.com/in/gayathri-p-s
